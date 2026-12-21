@@ -1,9 +1,9 @@
 {
-  "version": "20261214T202041Z",
-  "updatedAt": "2026-12-14T20:20:41Z",
+  "version": "20261221T112811Z",
+  "updatedAt": "2026-12-21T11:28:11Z",
   "metadata": {
     "sourceLabel": "generated-by-updater",
-    "checkedAt": "2026-12-14T20:20:41Z",
+    "checkedAt": "2026-12-21T11:28:11Z",
     "notes": "Bundle сформирован локальным скриптом, включает weekly upstream из Re-filter-lists, статичный adult-список и ручной словарь матов."
   },
   "blockedSites": [
